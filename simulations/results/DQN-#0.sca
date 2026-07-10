@@ -1,0 +1,1529 @@
+version 3
+run DQN-0-20260706-18:47:45-11134
+attr configname DQN
+attr datetime 20260706-18:47:45
+attr datetimef 20260706-184745
+attr experiment DQN
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network FogNetwork
+attr processid 11134
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config description "RL: trained DQN policy for offloading decisions"
+config *.iot[*].decisionMode "\"dqn\""
+config *.iot[*].modelDir "\"dqn_weights\""
+config network FogNetwork
+config sim-time-limit 100s
+config *.numIoT 15
+config *.numFog 5
+config seed-set 0
+config *.fog[*].statusInterval 0.1s
+config *.iot[*].localCpuRate 0.5
+config *.iot[*].decisionMode "\"roundRobin\""
+
+par FogNetwork.iot[0].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[0].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[0].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[0].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[0].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[0].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[0].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[0].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[0].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[0].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[0].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[0].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[0].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[0].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[0].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[1].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[1].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[1].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[1].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[1].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[1].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[1].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[1].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[1].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[1].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[1].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[1].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[1].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[1].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[1].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[2].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[2].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[2].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[2].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[2].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[2].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[2].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[2].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[2].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[2].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[2].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[2].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[2].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[2].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[2].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[3].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[3].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[3].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[3].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[3].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[3].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[3].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[3].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[3].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[3].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[3].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[3].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[3].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[3].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[3].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[4].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[4].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[4].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[4].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[4].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[4].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[4].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[4].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[4].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[4].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[4].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[4].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[4].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[4].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[4].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[5].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[5].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[5].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[5].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[5].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[5].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[5].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[5].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[5].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[5].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[5].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[5].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[5].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[5].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[5].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[5].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[5].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[5].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[5].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[5].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[5].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[5].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[5].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[5].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[5].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[5].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[5].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[5].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[5].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[5].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[6].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[6].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[6].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[6].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[6].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[6].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[6].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[6].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[6].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[6].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[6].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[6].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[6].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[6].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[6].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[6].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[6].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[6].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[6].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[6].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[6].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[6].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[6].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[6].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[6].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[6].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[6].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[6].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[6].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[6].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[7].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[7].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[7].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[7].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[7].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[7].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[7].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[7].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[7].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[7].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[7].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[7].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[7].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[7].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[7].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[7].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[7].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[7].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[7].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[7].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[7].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[7].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[7].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[7].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[7].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[7].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[7].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[7].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[7].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[7].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[8].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[8].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[8].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[8].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[8].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[8].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[8].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[8].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[8].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[8].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[8].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[8].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[8].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[8].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[8].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[8].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[8].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[8].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[8].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[8].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[8].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[8].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[8].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[8].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[8].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[8].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[8].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[8].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[8].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[8].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[9].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[9].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[9].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[9].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[9].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[9].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[9].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[9].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[9].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[9].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[9].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[9].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[9].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[9].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[9].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[9].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[9].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[9].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[9].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[9].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[9].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[9].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[9].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[9].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[9].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[9].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[9].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[9].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[9].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[9].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[10].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[10].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[10].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[10].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[10].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[10].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[10].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[10].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[10].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[10].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[10].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[10].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[10].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[10].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[10].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[10].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[10].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[10].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[10].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[10].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[10].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[10].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[10].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[10].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[10].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[10].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[10].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[10].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[10].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[10].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[11].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[11].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[11].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[11].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[11].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[11].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[11].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[11].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[11].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[11].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[11].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[11].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[11].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[11].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[11].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[11].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[11].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[11].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[11].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[11].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[11].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[11].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[11].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[11].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[11].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[11].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[11].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[11].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[11].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[11].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[12].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[12].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[12].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[12].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[12].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[12].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[12].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[12].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[12].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[12].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[12].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[12].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[12].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[12].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[12].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[12].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[12].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[12].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[12].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[12].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[12].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[12].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[12].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[12].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[12].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[12].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[12].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[12].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[12].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[12].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[13].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[13].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[13].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[13].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[13].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[13].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[13].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[13].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[13].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[13].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[13].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[13].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[13].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[13].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[13].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[13].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[13].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[13].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[13].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[13].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[13].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[13].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[13].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[13].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[13].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[13].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[13].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[13].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[13].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[13].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[14].out[0].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[14].out[0].channel disabled false
+attr mutable ""
+par FogNetwork.iot[14].out[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[0].out[14].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[0].out[14].channel disabled false
+attr mutable ""
+par FogNetwork.fog[0].out[14].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[14].out[1].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[14].out[1].channel disabled false
+attr mutable ""
+par FogNetwork.iot[14].out[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[1].out[14].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[1].out[14].channel disabled false
+attr mutable ""
+par FogNetwork.fog[1].out[14].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[14].out[2].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[14].out[2].channel disabled false
+attr mutable ""
+par FogNetwork.iot[14].out[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[2].out[14].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[2].out[14].channel disabled false
+attr mutable ""
+par FogNetwork.fog[2].out[14].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[14].out[3].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[14].out[3].channel disabled false
+attr mutable ""
+par FogNetwork.iot[14].out[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[3].out[14].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[3].out[14].channel disabled false
+attr mutable ""
+par FogNetwork.fog[3].out[14].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[14].out[4].channel typename "\"ned.DelayChannel\""
+par FogNetwork.iot[14].out[4].channel disabled false
+attr mutable ""
+par FogNetwork.iot[14].out[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.fog[4].out[14].channel typename "\"ned.DelayChannel\""
+par FogNetwork.fog[4].out[14].channel disabled false
+attr mutable ""
+par FogNetwork.fog[4].out[14].channel delay 0.01s
+attr mutable ""
+attr unit s
+par FogNetwork.iot[0] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[0] numFogServers 5
+par FogNetwork.iot[0] taskFile "\"tasks.csv\""
+par FogNetwork.iot[0] decisionMode "\"dqn\""
+par FogNetwork.iot[0] modelDir "\"dqn_weights\""
+par FogNetwork.iot[0] localCpuRate 0.5
+par FogNetwork.iot[0] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[0] txEnergyPerKb 0.05
+scalar FogNetwork.iot[0] hitRatio 1
+scalar FogNetwork.iot[0] tasksLocal 0
+scalar FogNetwork.iot[0] tasksOffloaded 134
+scalar FogNetwork.iot[0] energy:mean 13.873776746152053
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[0] energy:sum 1859.0860839843751
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[0] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[0] deadlineHit:count 134
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[0] e2eDelay:mean 0.09550223880597039
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[0] e2eDelay:max 0.38060000000000116
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[0] msgSent:count 134
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[1] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[1] numFogServers 5
+par FogNetwork.iot[1] taskFile "\"tasks.csv\""
+par FogNetwork.iot[1] decisionMode "\"dqn\""
+par FogNetwork.iot[1] modelDir "\"dqn_weights\""
+par FogNetwork.iot[1] localCpuRate 0.5
+par FogNetwork.iot[1] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[1] txEnergyPerKb 0.05
+scalar FogNetwork.iot[1] hitRatio 1
+scalar FogNetwork.iot[1] tasksLocal 0
+scalar FogNetwork.iot[1] tasksOffloaded 128
+scalar FogNetwork.iot[1] energy:mean 11.908136749267578
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[1] energy:sum 1524.24150390625
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[1] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[1] deadlineHit:count 128
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[1] e2eDelay:mean 0.10217421874999935
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[1] e2eDelay:max 0.4586999999999932
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[1] msgSent:count 128
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[2] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[2] numFogServers 5
+par FogNetwork.iot[2] taskFile "\"tasks.csv\""
+par FogNetwork.iot[2] decisionMode "\"dqn\""
+par FogNetwork.iot[2] modelDir "\"dqn_weights\""
+par FogNetwork.iot[2] localCpuRate 0.5
+par FogNetwork.iot[2] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[2] txEnergyPerKb 0.05
+scalar FogNetwork.iot[2] hitRatio 1
+scalar FogNetwork.iot[2] tasksLocal 0
+scalar FogNetwork.iot[2] tasksOffloaded 139
+scalar FogNetwork.iot[2] energy:mean 12.45023816883993
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[2] energy:sum 1730.58310546875
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[2] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[2] deadlineHit:count 139
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[2] e2eDelay:mean 0.09777266187050312
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[2] e2eDelay:max 0.34240000000001203
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[2] msgSent:count 139
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[3] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[3] numFogServers 5
+par FogNetwork.iot[3] taskFile "\"tasks.csv\""
+par FogNetwork.iot[3] decisionMode "\"dqn\""
+par FogNetwork.iot[3] modelDir "\"dqn_weights\""
+par FogNetwork.iot[3] localCpuRate 0.5
+par FogNetwork.iot[3] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[3] txEnergyPerKb 0.05
+scalar FogNetwork.iot[3] hitRatio 1
+scalar FogNetwork.iot[3] tasksLocal 0
+scalar FogNetwork.iot[3] tasksOffloaded 128
+scalar FogNetwork.iot[3] energy:mean 12.534840393066407
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[3] energy:sum 1604.4595703125
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[3] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[3] deadlineHit:count 128
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[3] e2eDelay:mean 0.09096328125000015
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[3] e2eDelay:max 0.43940000000000046
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[3] msgSent:count 128
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[4] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[4] numFogServers 5
+par FogNetwork.iot[4] taskFile "\"tasks.csv\""
+par FogNetwork.iot[4] decisionMode "\"dqn\""
+par FogNetwork.iot[4] modelDir "\"dqn_weights\""
+par FogNetwork.iot[4] localCpuRate 0.5
+par FogNetwork.iot[4] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[4] txEnergyPerKb 0.05
+scalar FogNetwork.iot[4] hitRatio 1
+scalar FogNetwork.iot[4] tasksLocal 0
+scalar FogNetwork.iot[4] tasksOffloaded 123
+scalar FogNetwork.iot[4] energy:mean 13.460342035060975
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[4] energy:sum 1655.6220703125
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[4] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[4] deadlineHit:count 123
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[4] e2eDelay:mean 0.08172520325203307
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[4] e2eDelay:max 0.3304000000000116
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[4] msgSent:count 123
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[5] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[5] numFogServers 5
+par FogNetwork.iot[5] taskFile "\"tasks.csv\""
+par FogNetwork.iot[5] decisionMode "\"dqn\""
+par FogNetwork.iot[5] modelDir "\"dqn_weights\""
+par FogNetwork.iot[5] localCpuRate 0.5
+par FogNetwork.iot[5] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[5] txEnergyPerKb 0.05
+scalar FogNetwork.iot[5] hitRatio 1
+scalar FogNetwork.iot[5] tasksLocal 0
+scalar FogNetwork.iot[5] tasksOffloaded 141
+scalar FogNetwork.iot[5] energy:mean 13.38321870844415
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[5] energy:sum 1887.0338378906251
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[5] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[5] deadlineHit:count 141
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[5] e2eDelay:mean 0.09755390070921953
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[5] e2eDelay:max 0.32560000000000144
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[5] msgSent:count 141
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[6] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[6] numFogServers 5
+par FogNetwork.iot[6] taskFile "\"tasks.csv\""
+par FogNetwork.iot[6] decisionMode "\"dqn\""
+par FogNetwork.iot[6] modelDir "\"dqn_weights\""
+par FogNetwork.iot[6] localCpuRate 0.5
+par FogNetwork.iot[6] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[6] txEnergyPerKb 0.05
+scalar FogNetwork.iot[6] hitRatio 1
+scalar FogNetwork.iot[6] tasksLocal 0
+scalar FogNetwork.iot[6] tasksOffloaded 141
+scalar FogNetwork.iot[6] energy:mean 13.013255970190604
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[6] energy:sum 1834.8690917968752
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[6] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[6] deadlineHit:count 141
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[6] e2eDelay:mean 0.0948312056737586
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[6] e2eDelay:max 0.34029999999999916
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[6] msgSent:count 141
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[7] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[7] numFogServers 5
+par FogNetwork.iot[7] taskFile "\"tasks.csv\""
+par FogNetwork.iot[7] decisionMode "\"dqn\""
+par FogNetwork.iot[7] modelDir "\"dqn_weights\""
+par FogNetwork.iot[7] localCpuRate 0.5
+par FogNetwork.iot[7] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[7] txEnergyPerKb 0.05
+scalar FogNetwork.iot[7] hitRatio 1
+scalar FogNetwork.iot[7] tasksLocal 0
+scalar FogNetwork.iot[7] tasksOffloaded 119
+scalar FogNetwork.iot[7] energy:mean 12.606197068671218
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[7] energy:sum 1500.137451171875
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[7] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[7] deadlineHit:count 119
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[7] e2eDelay:mean 0.08775630252100786
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[7] e2eDelay:max 0.3678999999999917
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[7] msgSent:count 119
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[8] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[8] numFogServers 5
+par FogNetwork.iot[8] taskFile "\"tasks.csv\""
+par FogNetwork.iot[8] decisionMode "\"dqn\""
+par FogNetwork.iot[8] modelDir "\"dqn_weights\""
+par FogNetwork.iot[8] localCpuRate 0.5
+par FogNetwork.iot[8] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[8] txEnergyPerKb 0.05
+scalar FogNetwork.iot[8] hitRatio 1
+scalar FogNetwork.iot[8] tasksLocal 0
+scalar FogNetwork.iot[8] tasksOffloaded 115
+scalar FogNetwork.iot[8] energy:mean 12.959299422554349
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[8] energy:sum 1490.31943359375
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[8] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[8] deadlineHit:count 115
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[8] e2eDelay:mean 0.09782695652173873
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[8] e2eDelay:max 0.4662000000000006
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[8] msgSent:count 115
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[9] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[9] numFogServers 5
+par FogNetwork.iot[9] taskFile "\"tasks.csv\""
+par FogNetwork.iot[9] decisionMode "\"dqn\""
+par FogNetwork.iot[9] modelDir "\"dqn_weights\""
+par FogNetwork.iot[9] localCpuRate 0.5
+par FogNetwork.iot[9] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[9] txEnergyPerKb 0.05
+scalar FogNetwork.iot[9] hitRatio 1
+scalar FogNetwork.iot[9] tasksLocal 0
+scalar FogNetwork.iot[9] tasksOffloaded 152
+scalar FogNetwork.iot[9] energy:mean 11.64111103258635
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[9] energy:sum 1769.4488769531251
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[9] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[9] deadlineHit:count 152
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[9] e2eDelay:mean 0.09897236842105213
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[9] e2eDelay:max 0.41090000000000515
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[9] msgSent:count 152
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[10] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[10] numFogServers 5
+par FogNetwork.iot[10] taskFile "\"tasks.csv\""
+par FogNetwork.iot[10] decisionMode "\"dqn\""
+par FogNetwork.iot[10] modelDir "\"dqn_weights\""
+par FogNetwork.iot[10] localCpuRate 0.5
+par FogNetwork.iot[10] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[10] txEnergyPerKb 0.05
+scalar FogNetwork.iot[10] hitRatio 1
+scalar FogNetwork.iot[10] tasksLocal 0
+scalar FogNetwork.iot[10] tasksOffloaded 135
+scalar FogNetwork.iot[10] energy:mean 12.587907986111112
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[10] energy:sum 1699.3675781250001
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[10] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[10] deadlineHit:count 135
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[10] e2eDelay:mean 0.09997629629629656
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[10] e2eDelay:max 0.31089999999999973
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[10] msgSent:count 135
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[11] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[11] numFogServers 5
+par FogNetwork.iot[11] taskFile "\"tasks.csv\""
+par FogNetwork.iot[11] decisionMode "\"dqn\""
+par FogNetwork.iot[11] modelDir "\"dqn_weights\""
+par FogNetwork.iot[11] localCpuRate 0.5
+par FogNetwork.iot[11] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[11] txEnergyPerKb 0.05
+scalar FogNetwork.iot[11] hitRatio 1
+scalar FogNetwork.iot[11] tasksLocal 0
+scalar FogNetwork.iot[11] tasksOffloaded 142
+scalar FogNetwork.iot[11] energy:mean 12.796130886883804
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[11] energy:sum 1817.0505859375
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[11] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[11] deadlineHit:count 142
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[11] e2eDelay:mean 0.11000845070422544
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[11] e2eDelay:max 0.43089999999999984
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[11] msgSent:count 142
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[12] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[12] numFogServers 5
+par FogNetwork.iot[12] taskFile "\"tasks.csv\""
+par FogNetwork.iot[12] decisionMode "\"dqn\""
+par FogNetwork.iot[12] modelDir "\"dqn_weights\""
+par FogNetwork.iot[12] localCpuRate 0.5
+par FogNetwork.iot[12] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[12] txEnergyPerKb 0.05
+scalar FogNetwork.iot[12] hitRatio 1
+scalar FogNetwork.iot[12] tasksLocal 0
+scalar FogNetwork.iot[12] tasksOffloaded 123
+scalar FogNetwork.iot[12] energy:mean 12.548678067835366
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[12] energy:sum 1543.48740234375
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[12] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[12] deadlineHit:count 123
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[12] e2eDelay:mean 0.09362520325203226
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[12] e2eDelay:max 0.39329999999999643
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[12] msgSent:count 123
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[13] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[13] numFogServers 5
+par FogNetwork.iot[13] taskFile "\"tasks.csv\""
+par FogNetwork.iot[13] decisionMode "\"dqn\""
+par FogNetwork.iot[13] modelDir "\"dqn_weights\""
+par FogNetwork.iot[13] localCpuRate 0.5
+par FogNetwork.iot[13] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[13] txEnergyPerKb 0.05
+scalar FogNetwork.iot[13] hitRatio 1
+scalar FogNetwork.iot[13] tasksLocal 0
+scalar FogNetwork.iot[13] tasksOffloaded 150
+scalar FogNetwork.iot[13] energy:mean 12.168616861979167
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[13] energy:sum 1825.292529296875
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[13] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[13] deadlineHit:count 150
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[13] e2eDelay:mean 0.09538
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[13] e2eDelay:max 0.4607000000000001
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[13] msgSent:count 150
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.iot[14] typename "\"tutorial.simulations.IoTDevice\""
+par FogNetwork.iot[14] numFogServers 5
+par FogNetwork.iot[14] taskFile "\"tasks.csv\""
+par FogNetwork.iot[14] decisionMode "\"dqn\""
+par FogNetwork.iot[14] modelDir "\"dqn_weights\""
+par FogNetwork.iot[14] localCpuRate 0.5
+par FogNetwork.iot[14] linkDelay 0.01s
+attr unit s
+par FogNetwork.iot[14] txEnergyPerKb 0.05
+scalar FogNetwork.iot[14] hitRatio 1
+scalar FogNetwork.iot[14] tasksLocal 0
+scalar FogNetwork.iot[14] tasksOffloaded 130
+scalar FogNetwork.iot[14] energy:mean 12.102344876802885
+attr recordingmode mean
+attr title "energy per task, mean"
+scalar FogNetwork.iot[14] energy:sum 1573.3048339843751
+attr recordingmode sum
+attr title "energy per task, sum"
+scalar FogNetwork.iot[14] deadlineHit:mean 1
+attr recordingmode mean
+attr title "deadline hit (1=met), mean"
+scalar FogNetwork.iot[14] deadlineHit:count 130
+attr recordingmode count
+attr title "deadline hit (1=met), count"
+scalar FogNetwork.iot[14] e2eDelay:mean 0.10294538461538447
+attr recordingmode mean
+attr title "end-to-end delay, mean"
+scalar FogNetwork.iot[14] e2eDelay:max 0.39390000000000214
+attr recordingmode max
+attr title "end-to-end delay, max"
+scalar FogNetwork.iot[14] msgSent:count 130
+attr recordingmode count
+attr title "messages sent, count"
+par FogNetwork.fog[0] typename "\"tutorial.simulations.FogServer\""
+par FogNetwork.fog[0] statusInterval 0.1s
+attr unit s
+scalar FogNetwork.fog[0] utilization 0.025432
+scalar FogNetwork.fog[0] tasksProcessed 28
+scalar FogNetwork.fog[0] queueBacklog:mean 0.10240714285714285
+attr recordingmode mean
+attr title "queue backlog (s), mean"
+scalar FogNetwork.fog[0] queueBacklog:max 0.2417
+attr recordingmode max
+attr title "queue backlog (s), max"
+scalar FogNetwork.fog[0] respTime:mean 0.11240714285714284
+attr recordingmode mean
+attr title "processing time, mean"
+scalar FogNetwork.fog[0] respTime:max 0.2517
+attr recordingmode max
+attr title "processing time, max"
+scalar FogNetwork.fog[0] msgReceived:count 28
+attr recordingmode count
+attr title "messages received, count"
+par FogNetwork.fog[1] typename "\"tutorial.simulations.FogServer\""
+par FogNetwork.fog[1] statusInterval 0.1s
+attr unit s
+scalar FogNetwork.fog[1] utilization 0.41909199999999996
+scalar FogNetwork.fog[1] tasksProcessed 747
+scalar FogNetwork.fog[1] queueBacklog:mean 0.08857121820615797
+attr recordingmode mean
+attr title "queue backlog (s), mean"
+scalar FogNetwork.fog[1] queueBacklog:max 0.3833
+attr recordingmode max
+attr title "queue backlog (s), max"
+scalar FogNetwork.fog[1] respTime:mean 0.09857121820615797
+attr recordingmode mean
+attr title "processing time, mean"
+scalar FogNetwork.fog[1] respTime:max 0.3933
+attr recordingmode max
+attr title "processing time, max"
+scalar FogNetwork.fog[1] msgReceived:count 747
+attr recordingmode count
+attr title "messages received, count"
+par FogNetwork.fog[2] typename "\"tutorial.simulations.FogServer\""
+par FogNetwork.fog[2] statusInterval 0.1s
+attr unit s
+scalar FogNetwork.fog[2] utilization 0.279847
+scalar FogNetwork.fog[2] tasksProcessed 272
+scalar FogNetwork.fog[2] queueBacklog:mean 0.13863235294117646
+attr recordingmode mean
+attr title "queue backlog (s), mean"
+scalar FogNetwork.fog[2] queueBacklog:max 0.4294
+attr recordingmode max
+attr title "queue backlog (s), max"
+scalar FogNetwork.fog[2] respTime:mean 0.14863235294117647
+attr recordingmode mean
+attr title "processing time, mean"
+scalar FogNetwork.fog[2] respTime:max 0.4394
+attr recordingmode max
+attr title "processing time, max"
+scalar FogNetwork.fog[2] msgReceived:count 272
+attr recordingmode count
+attr title "messages received, count"
+par FogNetwork.fog[3] typename "\"tutorial.simulations.FogServer\""
+par FogNetwork.fog[3] statusInterval 0.1s
+attr unit s
+scalar FogNetwork.fog[3] utilization 0.019759
+scalar FogNetwork.fog[3] tasksProcessed 44
+scalar FogNetwork.fog[3] queueBacklog:mean 0.05066818181818182
+attr recordingmode mean
+attr title "queue backlog (s), mean"
+scalar FogNetwork.fog[3] queueBacklog:max 0.207
+attr recordingmode max
+attr title "queue backlog (s), max"
+scalar FogNetwork.fog[3] respTime:mean 0.060668181818181816
+attr recordingmode mean
+attr title "processing time, mean"
+scalar FogNetwork.fog[3] respTime:max 0.217
+attr recordingmode max
+attr title "processing time, max"
+scalar FogNetwork.fog[3] msgReceived:count 44
+attr recordingmode count
+attr title "messages received, count"
+par FogNetwork.fog[4] typename "\"tutorial.simulations.FogServer\""
+par FogNetwork.fog[4] statusInterval 0.1s
+attr unit s
+scalar FogNetwork.fog[4] utilization 0.40368000000000004
+scalar FogNetwork.fog[4] tasksProcessed 909
+scalar FogNetwork.fog[4] queueBacklog:mean 0.07082618261826183
+attr recordingmode mean
+attr title "queue backlog (s), mean"
+scalar FogNetwork.fog[4] queueBacklog:max 0.4562
+attr recordingmode max
+attr title "queue backlog (s), max"
+scalar FogNetwork.fog[4] respTime:mean 0.08082618261826183
+attr recordingmode mean
+attr title "processing time, mean"
+scalar FogNetwork.fog[4] respTime:max 0.4662
+attr recordingmode max
+attr title "processing time, max"
+scalar FogNetwork.fog[4] msgReceived:count 909
+attr recordingmode count
+attr title "messages received, count"
+par FogNetwork typename "\"tutorial.simulations.FogNetwork\""
+par FogNetwork numIoT 15
+par FogNetwork numFog 5
+

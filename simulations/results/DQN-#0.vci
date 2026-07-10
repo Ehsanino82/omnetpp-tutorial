@@ -1,0 +1,272 @@
+file 319532 1783351065                                          
+version 3
+run DQN-0-20260706-18:47:45-11134
+attr configname DQN
+attr datetime 20260706-18:47:45
+attr datetimef 20260706-184745
+attr experiment DQN
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network FogNetwork
+attr processid 11134
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config description "RL: trained DQN policy for offloading decisions"
+config *.iot[*].decisionMode "\"dqn\""
+config *.iot[*].modelDir "\"dqn_weights\""
+config network FogNetwork
+config sim-time-limit 100s
+config *.numIoT 15
+config *.numFog 5
+config seed-set 0
+config *.fog[*].statusInterval 0.1s
+config *.iot[*].localCpuRate 0.5
+config *.iot[*].decisionMode "\"roundRobin\""
+
+vector 0 FogNetwork.iot[0] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 1 FogNetwork.iot[0] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 2 FogNetwork.iot[0] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 3 FogNetwork.iot[1] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 4 FogNetwork.iot[1] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 5 FogNetwork.iot[1] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 6 FogNetwork.iot[2] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 7 FogNetwork.iot[2] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 8 FogNetwork.iot[2] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 9 FogNetwork.iot[3] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 10 FogNetwork.iot[3] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 11 FogNetwork.iot[3] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 12 FogNetwork.iot[4] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 13 FogNetwork.iot[4] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 14 FogNetwork.iot[4] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 15 FogNetwork.iot[5] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 16 FogNetwork.iot[5] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 17 FogNetwork.iot[5] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 18 FogNetwork.iot[6] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 19 FogNetwork.iot[6] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 20 FogNetwork.iot[6] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 21 FogNetwork.iot[7] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 22 FogNetwork.iot[7] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 23 FogNetwork.iot[7] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 24 FogNetwork.iot[8] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 25 FogNetwork.iot[8] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 26 FogNetwork.iot[8] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 27 FogNetwork.iot[9] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 28 FogNetwork.iot[9] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 29 FogNetwork.iot[9] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 30 FogNetwork.iot[10] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 31 FogNetwork.iot[10] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 32 FogNetwork.iot[10] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 33 FogNetwork.iot[11] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 34 FogNetwork.iot[11] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 35 FogNetwork.iot[11] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 36 FogNetwork.iot[12] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 37 FogNetwork.iot[12] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 38 FogNetwork.iot[12] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 39 FogNetwork.iot[13] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 40 FogNetwork.iot[13] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 41 FogNetwork.iot[13] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 42 FogNetwork.iot[14] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 43 FogNetwork.iot[14] e2eDelay:vector ETV
+attr recordingmode vector
+attr title "end-to-end delay"
+vector 44 FogNetwork.iot[14] energy:vector ETV
+attr recordingmode vector
+attr title "energy per task"
+vector 45 FogNetwork.fog[0] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 46 FogNetwork.fog[0] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 47 FogNetwork.fog[0] queueBacklog:vector ETV
+attr recordingmode vector
+attr title "queue backlog (s)"
+vector 48 FogNetwork.fog[1] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 49 FogNetwork.fog[1] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 50 FogNetwork.fog[1] queueBacklog:vector ETV
+attr recordingmode vector
+attr title "queue backlog (s)"
+vector 51 FogNetwork.fog[2] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 52 FogNetwork.fog[2] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 53 FogNetwork.fog[2] queueBacklog:vector ETV
+attr recordingmode vector
+attr title "queue backlog (s)"
+vector 54 FogNetwork.fog[3] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 55 FogNetwork.fog[3] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 56 FogNetwork.fog[3] queueBacklog:vector ETV
+attr recordingmode vector
+attr title "queue backlog (s)"
+vector 57 FogNetwork.fog[4] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 58 FogNetwork.fog[4] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 59 FogNetwork.fog[4] queueBacklog:vector ETV
+attr recordingmode vector
+attr title "queue backlog (s)"
+0	6953 2347 690 81825 0.906 94.839 134 1 1 134 134
+1	9300 4750 858 81829 1.0186 94.892 134 0.015500000000002956 0.38060000000000116 12.797300000000032 1.843050930000011
+2	14050 4221 858 81829 1.0186 94.892 134 0.634521484375 24.754980468750002 1859.0860839843751 31220.2342157197
+3	18271 2251 338 81216 0.4846 94.148 128 1 1 128 128
+4	20522 4544 420 81384 0.533 94.3114 128 0.015999999999991132 0.4586999999999932 13.078299999999917 2.153073929999969
+5	25066 3995 420 81384 0.533 94.3114 128 0.558984375 24.824023437500003 1524.24150390625 24340.377817301753
+6	29061 2442 509 81916 0.6867 95 139 1 1 139 139
+7	31503 4928 594 82004 0.7387 95.1084 139 0.018100000000004002 0.34240000000001203 13.590399999999935 2.0169559399999937
+8	36431 4347 594 82004 0.7387 95.1084 139 0.555517578125 24.827001953125002 1730.58310546875 28630.303791766168
+9	40778 2254 771 81300 0.9629 94.2312 128 1 1 128 128
+10	43032 4691 857 81385 1.0113 94.3254 128 0.015099999999989677 0.43940000000000046 11.64330000000002 1.657722749999997
+11	47723 4182 857 81385 1.0113 94.3254 128 1.05849609375 24.94599609375 1604.4595703125 26934.998242688183
+12	51905 2289 250 81569 0.3506 94.5965 123 1 1 123 123
+13	54194 4506 337 81910 0.4509 94.9369 123 0.015200000000000102 0.3304000000000116 10.052200000000068 1.218767620000016
+14	58700 4015 337 81910 0.4509 94.9369 123 0.52451171875 24.964013671875 1655.6220703125 28392.044329872133
+15	62715 2630 859 80768 1.0406 93.6876 141 1 1 141 141
+16	65345 5180 947 80856 1.1685 93.7495 141 0.016199999999997772 0.32560000000000144 13.755099999999954 1.9379218099999955
+17	70525 4574 947 80856 1.1685 93.7495 141 0.75751953125 24.976513671875 1887.0338378906251 32206.999822533133
+18	75099 2637 247 81827 0.3334 94.8791 141 1 1 141 141
+19	77736 5174 253 81913 0.3888 94.9715 141 0.01680000000000348 0.34029999999999916 13.371199999999963 1.8514645599999988
+20	82910 4588 253 81913 0.3888 94.9715 141 0.6279785156250001 24.7705078125 1834.8690917968752 30826.255777299408
+21	87498 2216 1575 81134 1.8675 94.1025 119 1 1 119 119
+22	89714 4348 1754 81298 2.0473 94.2122 119 0.01499999999999968 0.3678999999999917 10.442999999999936 1.426535539999983
+23	94062 3856 1754 81298 2.0473 94.2122 119 1.068994140625 24.190478515625003 1500.137451171875 24939.667719690802
+24	97918 2145 2605 81390 3.0443 94.3665 115 1 1 115 115
+25	100063 4220 2608 81477 3.0766 94.4588 115 0.015100000000000335 0.4662000000000006 11.250099999999954 1.7750939699999915
+26	104283 3723 2608 81477 3.0766 94.4588 115 0.527001953125 24.808984375 1490.31943359375 25380.050800628665
+27	108006 2829 678 80858 0.8368 93.7782 152 1 1 152 152
+28	110835 5562 770 80943 0.9485 93.8231 152 0.01559999999999917 0.41090000000000515 15.043799999999925 2.3136003799999902
+29	116397 4979 770 80943 0.9485 93.8231 152 0.81748046875 24.643017578125 1769.4488769531251 28066.192580540184
+30	121376 2511 861 81740 1.0511 94.7624 135 1 1 135 135
+31	123887 4956 948 81748 1.1894 94.8092 135 0.015600000000006276 0.31089999999999973 13.496800000000036 1.964305440000012
+32	128843 4389 948 81748 1.1894 94.8092 135 0.5225097656250001 24.994482421875002 1699.3675781250001 28954.964344563487
+33	133232 2649 768 81031 0.9207 93.9264 142 1 1 142 142
+34	135881 5171 944 81120 1.1213 94.0263 142 0.01640000000000441 0.43089999999999984 15.621200000000012 2.5360375600000005
+35	141052 4582 944 81120 1.1213 94.0263 142 0.56650390625 24.893017578125 1817.0505859375 30469.68013464928
+36	145634 2290 334 81914 0.4186 94.9801 123 1 1 123 123
+37	147924 4499 421 82080 0.5914 95.1357 123 0.015199999999992997 0.39329999999999643 11.515899999999968 1.7051227699999902
+38	152423 4001 421 82080 0.5914 95.1357 123 0.50498046875 24.314013671875003 1543.48740234375 25509.305516090397
+39	156424 2795 81 81654 0.1125 94.6856 150 1 1 150 150
+40	159219 5512 166 81739 0.2663 94.7262 150 0.01529999999999987 0.4607000000000001 14.307 2.1537586399999986
+41	164731 4914 166 81739 0.2663 94.7262 150 0.62998046875 24.622998046875 1825.292529296875 30480.223218767645
+42	169645 2431 163 79607 0.2218 92.3691 130 1 1 130 130
+43	172076 4766 165 79785 0.2604 92.589 130 0.017000000000003013 0.39390000000000214 13.38289999999998 2.072067689999997
+44	176842 4237 165 79785 0.2604 92.589 130 0.556005859375 24.939501953125003 1573.3048339843751 25382.830657284263
+45	181079 512 1133 76255 1.3974 88.427 28 1 1 28 28
+46	181591 690 1133 76255 1.3974 88.427 28 0.028999999999999998 0.2517 3.1473999999999998 0.41694457999999995
+47	182281 689 1133 76255 1.3974 88.427 28 0.019 0.2417 2.8674 0.35679658
+48	182970 13911 339 81922 0.4946 95.01 747 1 1 747 747
+49	196881 18859 339 81922 0.4946 95.01 747 0.015 0.3933 73.6327 10.48295585
+50	215740 18994 339 81922 0.4946 95.01 747 0.005 0.3833 66.1627 9.08500185
+51	234734 5068 82 81915 0.1225 94.9901 272 1 1 272 272
+52	239802 6826 82 81915 0.1225 94.9901 272 0.0209 0.4394 40.428 7.44937964
+53	246628 6891 82 81915 0.1225 94.9901 272 0.0109 0.4294 37.708 6.66801964
+54	253519 823 677 81391 0.8287 94.3765 44 1 1 44 44
+55	254342 1163 677 81391 0.8287 94.3765 44 0.0152 0.217 2.6694 0.20954998
+56	255505 1108 677 81391 0.8287 94.3765 44 0.0052 0.207 2.2294 0.16056198
+57	256613 16937 164 81828 0.2318 94.8891 909 1 1 909 909
+58	273550 23096 164 81828 0.2318 94.8891 909 0.015099999999999999 0.4662 73.471 10.066649479999999
+59	296646 22885 164 81828 0.2318 94.8891 909 0.0050999999999999995 0.4562 64.381 8.688129479999999
+

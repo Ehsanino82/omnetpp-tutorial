@@ -1,0 +1,137 @@
+version 3
+run General-0-20260626-19:56:55-35414
+attr configname General
+attr datetime 20260626-19:56:55
+attr datetimef 20260626-195655
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network FogNetwork
+attr processid 35414
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config sim-time-limit 10s
+config network FogNetwork
+config sim-time-limit 100s
+config *.numIoT 15
+config *.numFog 5
+config seed-set 0
+config *.iot[*].decisionMode "\"roundRobin\""
+config *.fog[*].statusInterval 0.1s
+config *.iot[*].localCpuRate 0.5
+
+vector 0 FogNetwork.iot[0] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 1 FogNetwork.iot[1] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 2 FogNetwork.iot[2] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 3 FogNetwork.iot[3] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 4 FogNetwork.iot[4] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 5 FogNetwork.iot[5] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 6 FogNetwork.iot[6] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 7 FogNetwork.iot[7] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 8 FogNetwork.iot[8] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 9 FogNetwork.iot[9] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 10 FogNetwork.iot[10] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 11 FogNetwork.iot[11] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 12 FogNetwork.iot[12] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 13 FogNetwork.iot[13] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 14 FogNetwork.iot[14] msgSent:vector ETV
+attr recordingmode vector
+attr title "messages sent"
+vector 15 FogNetwork.fog[0] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 16 FogNetwork.fog[0] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 17 FogNetwork.fog[1] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 18 FogNetwork.fog[1] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 19 FogNetwork.fog[2] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 20 FogNetwork.fog[2] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 21 FogNetwork.fog[3] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 22 FogNetwork.fog[3] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+vector 23 FogNetwork.fog[4] msgReceived:vector ETV
+attr recordingmode vector
+attr title "messages received"
+vector 24 FogNetwork.fog[4] respTime:vector ETV
+attr recordingmode vector
+attr title "processing time"
+0	641	0.835	1
+0	4176	5.238	1
+1	6831	8.594	1
+8	1124	1.414	1
+8	2413	3.048	1
+10	6828	8.513	1
+11	1847	2.346	1
+11	5622	7.073	1
+13	1930	2.426	1
+13	6585	8.24	1
+14	4819	6.041	1
+15	642	0.845	1
+15	1125	1.424	1
+15	1848	2.356	1
+15	1931	2.436	1
+15	4820	6.051	1
+15	6829	8.523	1
+15	6837	8.604	1
+16	642	0.845	0.0188
+16	1125	1.424	0.1173
+16	1848	2.356	0.0339
+16	1931	2.436	0.0167
+16	4820	6.051	0.221
+16	6829	8.523	0.0304
+16	6837	8.604	0.2008
+17	2414	3.058	1
+17	4177	5.248	1
+17	5623	7.083	1
+17	6586	8.25	1
+18	2414	3.058	0.0516
+18	4177	5.248	0.0186
+18	5623	7.083	0.2207
+18	6586	8.25	0.048799999999999996
+
